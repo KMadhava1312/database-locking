@@ -1,0 +1,22 @@
+CREATE DATABASE movie_ticckets_db;
+
+USE movie_ticckets_db;
+
+SHOW DATABASES;
+
+
+SELECT * FROM Seat s ;
+
+INSERT INTO seat (movieName, booked, version) VALUES
+('Inception', false, 0),
+('Titanic', false, 0),
+('Avengers: Endgame', false, 0),
+('Interstellar', false, 0),
+('The Dark Knight', false, 0);
+
+
+
+http://localhost:2026/booking/pessimistic/4
+
+
+http://localhost:2026/booking/optimistic/2
